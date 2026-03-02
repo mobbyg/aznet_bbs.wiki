@@ -1,8 +1,33 @@
-# Welcome to the anet_bbs wiki!
-![](http://i.imgur.com/ngZNxzU.png)
+# AZNet BBS — Overview
 
-Since a few people have been asking for a GitHub of this, I figured it was time to do it. I'll add notes that I have compiled while working out how I wanted to do things which I hope will help make the roadmap for this a little easier.
+AZNet BBS is a modern reimplementation of CNet Pro, a historically significant BBS platform originally developed for Amiga systems.
 
-For now, please have a look and if you can make any changes or better yet, fix something, please do. And Questions are always welcomed. 
+---
 
+The project focuses on:
 
+    * Authentic behavior
+    * Clean internal architecture
+    * Learning-focused implementation (asyncio)
+
+* AZNet is not a web forum or retro skin — it is a real text-mode BBS.
+
+## Why AZNet Exists
+
+    * CNet Pro had a uniquely cohesive SysOp and user experience
+    * Modern systems lack a clean reference BBS implementation
+    * asyncio enables scalable, readable, single-threaded servers
+    * This project preserves legacy ideas without legacy constraints
+
+## What AZNet Is
+
+    * A telnet-accessible BBS
+    * ANSI text interface
+    * Node-based session management
+    * Centralized SysOp control panel
+
+What AZNet Is Not
+
+    * A modem emulator
+    * A web UI
+    * A partial clone or theme
